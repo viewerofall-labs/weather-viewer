@@ -2,6 +2,7 @@ import QtQuick
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 import "grove.js" as Grove
 
 PluginSettings {
@@ -82,7 +83,7 @@ PluginSettings {
         defaultValue: "sprout"
     }
 
-    DankButton {
+    DButton {
         text: I18n.tr("Fast-Forward 1 Day")
         buttonHeight: 36
         onClicked: {
@@ -124,7 +125,7 @@ PluginSettings {
                 wrapMode: Text.WordWrap
             }
 
-            DankButton {
+            DButton {
                 text: I18n.tr("Reset data")
                 backgroundColor: Theme.error
                 textColor: Theme.surfaceContainer

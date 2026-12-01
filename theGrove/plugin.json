@@ -9,7 +9,7 @@
     "component": "./GroveWidget.qml",
     "icon": "park",
     "settings": "./GroveSettings.qml",
-    "requires_dms": ">=1.2.0",
+    "requires_dms": ">=2.0.0",
     "requires": ["notify-send"],
     "permissions": [
         "settings_read",

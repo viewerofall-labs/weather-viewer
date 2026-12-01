@@ -5,6 +5,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -86,7 +87,7 @@ PluginComponent {
                     height: Math.max(1, root.barThickness || 1)
                 }
 
-                DankIcon {
+                DIcon {
                     name: "schedule"
                     size: Theme.barIconSize(root.barThickness, -4)
                     color: Theme.primary

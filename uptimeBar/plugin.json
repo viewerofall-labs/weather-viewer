@@ -9,6 +9,6 @@
   "component": "./UptimeBar.qml",
   "settings": "./UptimeBarSettings.qml",
   "icon": "schedule",
-  "requires_dms": ">=1.4.0",
+  "requires_dms": ">=2.0.0",
   "permissions": ["settings_read", "settings_write", "filesystem_read"]
 }
